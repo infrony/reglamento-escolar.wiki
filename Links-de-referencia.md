@@ -1,2 +1,3 @@
 # Documentos de referencia
 [Código de ética para los educadores](http://www.meduca.gob.pa/sites/default/files/2015-12/Codigo%20de%20etica%20Docente.pdf)
+[Informe de problemas comunes de conducta en las escuelas](http://www.meduca.gob.pa/sites/default/files/DNEE/page/doc/Los%20problemas%20de%20conducta%20en%20la%20escuela,%20Manual%20para%20el%20doce.pdf)
